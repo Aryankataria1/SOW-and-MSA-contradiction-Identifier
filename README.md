@@ -206,11 +206,7 @@ This project uses the **Google Gemini API** (free tier).
 
 To get your own API key: [https://aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)
 
-If you need access to the API keys used during the hackathon for evaluation/testing purposes, contact:
 
-**Aryan Jain (Team Lead)**
-- Email: aryanjain8130@gmail.com
-- Phone: 9810577964
 
 ---
 
@@ -269,8 +265,6 @@ Contract-SOW-Risk-Analyzer/
 
 | Name | Role |
 |---|---|
-| Aryan Jain | Team Lead, Backend |
-| Vanshika Garg | Frontend |
 | Aryan Kataria | Backend |
-| Devashish Gupta | API Integration |
-| Panvir Singh | Database Integration |
+| Vanshika Garg | Frontend and Database Integration |
+| Devashish Gupta | API Integration and Database Integration |
