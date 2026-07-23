@@ -268,3 +268,22 @@ Contract-SOW-Risk-Analyzer/
 | Aryan Kataria | Backend |
 | Vanshika Garg | Frontend and Database Integration |
 | Devashish Gupta | API Integration and Database Integration |
+
+## 📄 License & Usage
+
+© 2026 ClauseForce Team. All rights reserved.
+
+This repository is made public solely for portfolio, demonstration, and 
+evaluation purposes (e.g. resumes, hackathon submissions, academic review). 
+
+No license is granted for reuse, reproduction, modification, or 
+redistribution of this code, in whole or in part, without explicit written 
+permission from the authors.
+
+If you'd like to reference, build upon, or collaborate on this project, 
+please reach out to the contributors directly.
+
+**Contributors:**
+- Aryan Kataria — Parsing & Graph Visualization
+- Vanshika Garg — Frontend & Integration
+- Devashish Gupta — Analysis & Risk Scoring Logic
